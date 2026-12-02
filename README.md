@@ -1,3 +1,3 @@
-python code for John Toth's masters project.  
+Python code for John Toth's Masters by Research.  
 University of Leeds.  
-2024-2026  
+August 2024 - September 2026  
