@@ -3,9 +3,9 @@ University of Leeds. 2024-2026
 Programs in approximate order of use:**  
 
 **GLANCE_1_filter_dataframe.ipynb**  
--Read all GLANCE data. From /Glance_data/*.parquet  
--Filter and edit data. Re-number classes.  
--Save edited file. To /Glance_data/*.parquet  
+- Read all GLANCE data. From /Glance_data/*.parquet  
+- Filter and edit data. Re-number classes.  
+- Save edited file. To /Glance_data/*.parquet  
 
 **GLANCE_2_filter_by_shapefile.ipynb**  
 -Read edited GLANCE data. From /Glance_data/*.parquet  
