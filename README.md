@@ -1,6 +1,5 @@
 **Python code for John Toth's masters project.  
-University of Leeds. 2024-2026  
-Programs in approximate order of use:**  
+University of Leeds. 2024-2026**  
 
 **GLANCE_1_filter_dataframe.ipynb**  
 - Read all GLANCE data. From /Glance_data/*.parquet  
@@ -60,7 +59,52 @@ Programs in approximate order of use:**
 - Instantiate Pytorch model and load saved weights. From /Patch_models/*.pt or /Pixel_models/*.pt  
 - Run inference on Sentinel or AE cube.  
 - Save landcover map to file. To /Inference_Maps/*.npy  
-- Plot Sentinel image plus landcover map side by side. Using matplot lib.  
+- Plot Sentinel image plus landcover map side by side. Using matplot lib.
+
+**Inference_Predict_Random.ipynb**  
+- Define Pytorch model class for Patch_CNN or Alpha_FC.  
+- Instantiate Pytorch model and load saved weights. From /Patch_models/*.pt or /Pixel_models/*.pt
+- Import random patch data. From /Inference_Patches/*.npy  
+- or import random AE embeddings. From /Inference_Points/*.npy
+- Run inference on random Patches/Embeddings.
+- Save count data. No of points per class. To /Inference_Patches/*count.npy or /Inference_Points/*count.npy
+- Save predicted index. Class per sample. To /Inference_Patches/*.npy or /Inference_Points/*.npy  
+- Calculate Change Matrix. Save to /Inference_Change/*.npy
+
+**Pytorch_Alpha.ipynb**  
+- Load training data. From /Pixel_data/*.npy  
+- Load training labels. From /Pixel_data/*.labels.npy  
+- Create Dataset subclass.  
+- Instantiate Dataset object and split into training and test dataset.  
+- Define Alpha_FC model class from nn.Module class.  
+- Instantiate model object.  
+- Train model. Plot and save loss curve. To /Pixel_models/*.jpg and *.npy  
+- Test model. Calculate accuracy.  
+- Create Confusion Matrix and calculate F1 scores.  
+- Save Pytorch model to file. To /Pixel_models/*.pt  
+
+**Pytorch_CNN_Patch.ipynb**  
+- Load training data. From /Patch_data/*.npy  
+- Load training labels. From /Patch_data/*.labels.npy  
+- Create Dataset subclass.  
+- Instantiate Dataset object and split into training and test dataset.  
+- Define Patch model class from nn.Module class.  
+- Instantiate model object.  
+- Train model. Plot and save loss curve. To /Patch_models/*.jpg and *.npy  
+- Test model. Calculate accuracy.  
+- Create Confusion Matrix and calculate F1 scores.  
+- Save Pytorch model to file. To /Patch_models/*.pt  
+
+**Select_Random_Points.ipynb**  
+- Read biome shapefiles. From /WWF_TEOW/*.parquet.  
+- Reproject polygons to equal area projection.  
+- Explode and Dissolve gdf so each biome is a single polygon.  
+- Create random points inside polygon.  
+- Convert points back to lat/lon epsg 4326.  
+- Save points to file. /Inference_Points/*.parquet  
+
+
+
 
 
 
