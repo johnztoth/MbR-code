@@ -23,6 +23,18 @@ Programs in approximate order of use:
 -Save GLANCE label data to file; shape[no samples,1]; To /Patch_data/*.npy  
 -or save random patch data to file; shape[no samples,10,5,5]. To /Inference_Patches/*.npy  
 
+**Inference_Plots_Regional_landcover.ipynb**  
+-Select Year, Region, Model  
+-Read predicted class. From /Inference_Points/*.npy  
+-Read points locations. From /Inference_Points/*.parquet  
+-Merge locations with predicted class  
+-Plot landcover points  
+-Read predicted class from two years  
+-Plot change map  
+
+
+
+
 **AlphaEarth_Extraction.ipynb**  
 -Read GLANCE data. One file per biome. From /Glance_data/*.parquet  
 -Extract AE embeddings using geemap.  
