@@ -19,19 +19,19 @@ GLANCE_3_extract_patches.ipynb
 -Read GLANCE points for each biome. From /Glance_data/*.parquet  
 -or read random points for each biome per year. From /Inference_Points/*.parquet  
 -Extract patch data from Sentinel-2 collection using geemap. One patch per sample/point.  
--Save GLANCE patch data to file; shape[no samples, 250]; To /Patch_data/*.npy  
--Save GLANCE label data to file; shape[no samples, 1]; To /Patch_data/*.npy  
--or save random patch data to file; shape[no samples, 250]. To /Inference_Patches/*.npy  
+-Save GLANCE patch data to file; shape[no samples,10,5,5]; To /Patch_data/*.npy  
+-Save GLANCE label data to file; shape[no samples,1]; To /Patch_data/*.npy  
+-or save random patch data to file; shape[no samples,10,5,5]. To /Inference_Patches/*.npy  
 
 AlphaEarth_Extraction.ipynb  
 -Read GLANCE data. One file per biome. From /Glance_data/*.parquet  
 -Extract AE embeddings using geemap.  
--Save embeddings to file; shape[no samples, 64]; To /Pixel_data/*.npy  
--Save labels to file; shape[no samples, 1]; To /Pixel_data/*.npy  
+-Save embeddings to file; shape[no samples,64]; To /Pixel_data/*.npy  
+-Save labels to file; shape[no samples,1]; To /Pixel_data/*.npy  
 
 AlphaEarth_Random_extraction.ipynb  
 -Read random sample locations. From /Inference_points/*.parquet  
 -Extract AE embeddings from random locations using geemap.  
--Save embeddings to file; shape[no samples, 64]; To /Inference_points/*.npy  
+-Save embeddings to file; shape[no samples,64]; To /Inference_points/*.npy  
 
 
