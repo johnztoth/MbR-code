@@ -2,7 +2,7 @@ Python code for John Toth's masters project.
 University of Leeds. 2024-2026  
 Programs in approximate order of use:  
 
-GLANCE_1_filter_dataframe.ipynb  
+#GLANCE_1_filter_dataframe.ipynb#  
 -Read all GLANCE data. From /Glance_data/*.parquet  
 -Filter and edit data. Re-number classes.  
 -Save edited file. To /Glance_data/*.parquet  
