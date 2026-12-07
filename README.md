@@ -1,27 +1,28 @@
 Python code for John Toth's masters project.  
 University of Leeds. 2024-2026  
-Programs in approximate order of use:
+Programs in approximate order of use:  
 
-GLANCE_1_filter_dataframe.ipynb
--Read all GLANCE data. From /Glance_data/*.parquet
--Filter and edit data. Re-number classes.
--Save edited file. To /Glance_data/*.parquet
+GLANCE_1_filter_dataframe.ipynb  
+-Read all GLANCE data. From /Glance_data/*.parquet  
+-Filter and edit data. Re-number classes.  
+-Save edited file. To /Glance_data/*.parquet  
 
-GLANCE_2_filter_by_shapefile.ipynb
--Read edited GLANCE data. From /Glance_data/*.parquet
--Read biome shapefiles. From /WWF_TEOW/*.shp
--Plot global maps
--Extract GLANCE points inside each biome shapefile
--Plot extracted points
--Save GLANCE points per biome; To /Glance_data/*.parquet
+GLANCE_2_filter_by_shapefile.ipynb  
+-Read edited GLANCE data. From /Glance_data/*.parquet  
+-Read biome shapefiles. From /WWF_TEOW/*.shp  
+-Plot global maps  
+-Extract GLANCE points inside each biome shapefile  
+-Plot extracted points  
+-Save GLANCE points per biome; To /Glance_data/*.parquet  
 
-GLANCE_3_extract_patches.ipynb
--Read GLANCE points for each biome. From /Glance_data/*.parquet
--or read random points for each biome per year. From /Inference_Points/*.parquet
--Extract patch data from Sentinel-2 collection using geemap. One patch per sample/point.
--Save GLANCE patch data to file. To /Patch_data/*.npy
--Save GLANCE label data to file. To /Patch_data/*.npy
--or save random patch data to file. No labels. To /Inference_Patches/*.npy
+GLANCE_3_extract_patches.ipynb  
+-Read GLANCE points for each biome. From /Glance_data/*.parquet  
+-or read random points for each biome per year. From /Inference_Points/*.parquet  
+-Extract patch data from Sentinel-2 collection using geemap. One patch per sample/point.  
+-Save GLANCE patch data to file. To /Patch_data/*.npy  
+-Save GLANCE label data to file. To /Patch_data/*.npy  
+-or save random patch data to file. No labels. To /Inference_Patches/*.npy  
+
 
 
 
