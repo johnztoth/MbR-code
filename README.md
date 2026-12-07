@@ -34,4 +34,13 @@ AlphaEarth_Random_extraction.ipynb
 -Extract AE embeddings from random locations using geemap.  
 -Save embeddings to file; shape[no samples,64]; To /Inference_points/*.npy  
 
+Inference_Extract_Cube.ipynb  
+-Select points of interest (lat, lon).  
+-Create bounding box 10 degrees x 10 degrees.    
+-plot Sentinel image (or AE image) for box.  
+-Convert point of interest to UTM metres easting and northing.  
+-Create boundaing box 10 km x 10 km.  
+-Plot image for box.  
+-Export Sentinel-2 image (10 bands) or AE image (64 bands) as Geotiff to Google Drive.  
+
 
